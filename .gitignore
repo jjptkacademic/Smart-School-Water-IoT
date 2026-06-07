@@ -1,0 +1,17 @@
+# Ignore everything by default
+*
+
+# Allow directories to be traversed
+!*/
+
+# Allow README.md and .gitignore
+!README.md
+!.gitignore
+
+# Allow PDF files at any level
+!**/*.pdf
+!*.pdf
+
+# Allow Arduino source files at any level
+!**/*.ino
+!*.ino
